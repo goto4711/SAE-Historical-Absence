@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# Jupyter
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# Project Specific
+docs/*.png
+*.zip
+*.tar.gz
+data/
+models/
+results/
+logs/
+experiments/
+*.pt
+*.arrow
+*.bin
+*.h5
+*.joblib
